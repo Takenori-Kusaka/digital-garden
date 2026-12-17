@@ -192,8 +192,8 @@ history:
     role: プロジェクトメンバー（後半は移管を担当）
     team: 5名
     scope: 詳細設計、実装、結合・システムテスト、商品化チームへの移管。
-    tech: Vert.x, ETL, PLC, SDK
-    body: 産業機器とITのあいだでデータ連携が分断されていた。Vert.xで疎結合なETL Gatewayを実装し、拡張用SDKとGUIを提供した。デジタルツイン構想の先駆けとなるIoT連携を形にし、商品化チームへ引き渡した。
+    tech: Vert.x, ETL, PLC, SDK, MQTT/MQTTS, AWS IoT Core, Siemens MindSphere
+    body: 産業機器とITのあいだでデータ連携が分断されていた。Vert.xで疎結合なETL Gatewayを実装し、拡張用SDKとGUIを提供した。産業機器のデータは MQTT/MQTTS で AWS IoT Core や Siemens MindSphere などのクラウドへ送れるようにした。デジタルツイン構想の先駆けとなるIoT連携を形にし、商品化チームへ引き渡した。
   note: 旧社名 オムロンソフトウェア株式会社。2025年10月1日に社名変更。
 - company: 株式会社メイテック
   from: 2015年2月
